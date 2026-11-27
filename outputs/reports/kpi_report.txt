@@ -1,0 +1,28 @@
+============================================================
+RETAIL SALES KPI SUMMARY REPORT
+============================================================
+
+EXECUTIVE KPIs
+  Total Revenue:         $ 12,642,501.91
+  Total Orders:                  25,035
+  Unique Customers:               1,590
+  Units Sold:                   178,312
+  Average Order Value:   $        504.99
+  Total Profit:          $  1,467,457.29
+  Profit Margin:                  11.61%
+
+TOP 10 PRODUCTS BY REVENUE
+  Rank  Product Name                                            Revenue
+  ----------------------------------------------------------------------
+  1     Apple Smart Phone, Full Size                       $   86,935.78
+  2     Cisco Smart Phone, Full Size                       $   76,441.53
+  3     Motorola Smart Phone, Full Size                    $   73,156.30
+  4     Nokia Smart Phone, Full Size                       $   71,904.56
+  5     Canon imageCLASS 2200 Advanced Copier              $   61,599.82
+  6     Hon Executive Leather Armchair, Adjustable         $   58,193.48
+  7     Office Star Executive Leather Armchair, Adjustable $   50,661.68
+  8     Harbour Creations Executive Leather Armchair, Adjustable $   50,121.52
+  9     Samsung Smart Phone, Cordless                      $   48,653.46
+  10    Nokia Smart Phone, with Caller ID                  $   47,877.79
+
+END OF KPI REPORT

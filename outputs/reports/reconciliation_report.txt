@@ -1,0 +1,30 @@
+======================================================================
+CROSS-LAYER RECONCILIATION REPORT
+Total checks: 20   PASSED: 20   FAILED/REVIEW: 0
+======================================================================
+
+ROW COUNT CHECKS
+  Check                                           Expected     Actual    Diff% Status
+  -------------------------------------------------------------------------------------
+  Row count – Raw CSV                               51,290     51,290  0.0000% PASS
+  Row count – Cleaned CSV vs Raw                    51,290     51,290  0.0000% PASS
+  Row count – Fact CSV vs Raw                       51,290     51,290  0.0000% PASS
+
+TOTAL SALES ACCURACY CHECKS
+  Check                                                    Source       Actual    Diff% Status
+  ------------------------------------------------------------------------------------------
+  Total Sales – Cleaned CSV vs Raw CSV               12,642,501.91 12,642,501.91  0.0000% PASS
+  Total Sales – Fact CSV vs Raw CSV                  12,642,501.91 12,642,501.91  0.0000% PASS
+  Total Sales – SQLite Star Schema vs Raw CSV        12,642,501.91 12,642,501.91  0.0000% PASS
+
+TOP-10 PRODUCT RANKING CHECKS (Python vs SQL)
+  Top-10 Products – Python vs SQL name match: 10/10 names matched → PASS
+
+MONTHLY SALES SPOT CHECKS
+  Monthly Sales 2011-01 – Python vs SQL              py=98,898.49 sql=98,898.49 diff=0.0000% → PASS
+  Monthly Sales 2014-12 – Python vs SQL              py=503,143.69 sql=503,143.69 diff=0.0000% → PASS
+
+REGIONAL SALES SPOT CHECKS
+  Top Region Sales (Central) – Python vs SQL         py=2,822,302.52 sql=2,822,302.52 diff=0.0000% → PASS
+
+OVERALL RESULT: ALL PASSED ✓

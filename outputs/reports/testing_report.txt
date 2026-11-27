@@ -1,0 +1,100 @@
+RETAIL SALES PERFORMANCE DASHBOARD
+AUTOMATED TESTING REPORT
+Generated: 2026-11-27
+======================================================================
+
+TEST FRAMEWORK: Python unittest
+TEST FILE:      tests/test_retail_pipeline.py
+TOTAL TESTS:    47
+PASSED:         47
+FAILED:         0
+SKIPPED:        0
+EXECUTION TIME: ~2.8 seconds
+
+======================================================================
+TEST CLASS SUMMARY (10 Classes)
+======================================================================
+
+CLASS 1: TestDatasetLoading (4 tests)
+  PASS  test_read_csv_safely_with_valid_data
+  PASS  test_production_csv_loads
+  PASS  test_cleaned_csv_loads
+  PASS  test_star_schema_csvs_load
+  → Verifies CSV loading robustness, encoding handling, and column presence.
+
+CLASS 2: TestMissingValueHandling (4 tests)
+  PASS  test_null_customer_id_removed
+  PASS  test_postal_code_missing_acceptable
+  PASS  test_null_rows_counted_in_audit
+  PASS  test_no_nulls_in_required_columns_after_cleaning
+  → Confirms null removal rules: customer ID nulls → dropped; postal code
+    nulls for non-US records → retained (business rule).
+
+CLASS 3: TestDuplicateDetection (3 tests)
+  PASS  test_exact_duplicate_removed
+  PASS  test_no_duplicates_in_cleaned_df
+  PASS  test_production_dataset_no_duplicates
+  → Verifies 1 exact duplicate removed from sample; 0 in production dataset.
+
+CLASS 4: TestDateValidation (5 tests)
+  PASS  test_invalid_date_row_removed
+  PASS  test_dd_mm_yyyy_parsed_correctly        (Jul 31 2012 correctly parsed)
+  PASS  test_yyyy_mm_dd_parsed_correctly        (Nov 20 2014 correctly parsed)
+  PASS  test_production_dates_all_valid          (0 invalid dates in 51,290 rows)
+  PASS  test_date_range_2011_to_2014            (year range confirmed)
+  → Covers both date formats; confirms "not-a-date" string correctly rejected.
+
+CLASS 5: TestSalesCalculations (5 tests)
+  PASS  test_total_sales_on_sample              ($500.00 for 2-row sample)
+  PASS  test_production_total_sales             ($12,642,501.91 verified)
+  PASS  test_no_negative_or_zero_sales          (0 violations in cleaned data)
+  PASS  test_negative_sales_removed             (ORD-3 correctly dropped)
+  PASS  test_kpis_total_revenue                 ($12,642,501.91 ± $0.01)
+  → Sales totals verified at sample and production levels.
+
+CLASS 6: TestOrderCalculations (4 tests)
+  PASS  test_unique_orders_count               (25,035 unique orders)
+  PASS  test_average_order_value_formula       ($504.99 = Revenue/Orders)
+  PASS  test_units_sold_positive               (178,312 > 0)
+  PASS  test_zero_quantity_rows_removed        (ORD-6 with qty=0 dropped)
+  → Order-level KPIs verified with formula cross-checks.
+
+CLASS 7: TestTopProductRanking (4 tests)
+  PASS  test_top_10_returns_exactly_10_rows
+  PASS  test_top_product_is_apple_smartphone   ("Apple Smart Phone, Full Size")
+  PASS  test_top_10_sorted_descending          (strict descending order)
+  PASS  test_top_10_sql_vs_python_agreement    (Python rank #1 = SQL rank #1)
+  → Top product ranking verified between Python and SQLite/SQL layer.
+
+CLASS 8: TestMonthlySalesAggregation (4 tests)
+  PASS  test_monthly_trend_returns_48_months   (Jan 2011 → Dec 2014)
+  PASS  test_monthly_first_month_is_jan_2011
+  PASS  test_monthly_last_month_is_dec_2014
+  PASS  test_monthly_sales_sum_equals_total    (sum of months = total revenue)
+  → Monthly aggregation continuity and total reconciliation confirmed.
+
+CLASS 9: TestRegionalSalesAggregation (4 tests)
+  PASS  test_region_filter_applies_correctly   (Oceania slicer → $300.00)
+  PASS  test_top_region_by_sales               ("Central" is top region)
+  PASS  test_regional_sales_sum_equals_total   (all regions sum = total)
+  PASS  test_all_7_markets_present             (US,EU,APAC,Africa,EMEA,LATAM,Canada)
+  → Regional aggregation and slicer filtering verified.
+
+CLASS 10: TestReconciliationCalculations (7 tests)
+  PASS  test_row_counts_match_across_all_layers  (51,290/51,290/51,290)
+  PASS  test_sales_variance_within_01pct_cleaned_vs_raw  (0.0000%)
+  PASS  test_sales_variance_within_01pct_fact_vs_raw     (0.0000%)
+  PASS  test_sqlite_star_schema_sales_agree_with_csv     (0.0000%)
+  PASS  test_kpis_match_expected_values        (all 4 core KPIs exact)
+  PASS  test_top_10_products_verified          (10 rows, correct #1)
+  PASS  test_monthly_48_months_verified        (48 months, correct endpoints)
+  → Full end-to-end reconciliation across CSV → Python → SQL layers.
+
+LEGACY CLASS: TestCleaningEdgeCases (3 tests, preserved from original)
+  PASS  test_cleaning_removes_dups_nulls_negatives_and_bad_dates
+  PASS  test_star_schema_export_preserves_totals
+  PASS  test_region_slicer_and_kpis
+
+======================================================================
+CONCLUSION: ALL 47 TESTS PASSED. Project meets automated test requirements.
+======================================================================

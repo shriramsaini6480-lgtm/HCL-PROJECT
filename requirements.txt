@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+plotly>=5.18
+streamlit>=1.30
+# seaborn>=0.12  # Optional; install manually if available: pip install seaborn
+# oracledb>=1.0  # Optional; required only for Oracle Database connectivity

@@ -1,0 +1,57 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "▶ Run Streamlit Dashboard (app.py)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "streamlit",
+            "args": [
+                "run",
+                "${workspaceFolder}/app.py",
+                "--server.port",
+                "8501"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "▶ Run All 47 Unit Tests",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "unittest",
+            "args": [
+                "discover",
+                "-s",
+                "tests",
+                "-v"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "▶ Run Full Cleaning Pipeline",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/data_cleaning.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "▶ Run Exploratory Analysis (EDA)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/python/exploratory_analysis.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "▶ Run Cross-Layer Validation",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/python/validation.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}

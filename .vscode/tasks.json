@@ -1,0 +1,32 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Start Streamlit Dashboard",
+            "type": "shell",
+            "command": "& \"C:\\Users\\ShriRam Saini\\AppData\\Local\\Python\\bin\\python.exe\" -m streamlit run app.py --server.port 8501",
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        },
+        {
+            "label": "Run Automated Tests (47 Tests)",
+            "type": "shell",
+            "command": "& \"C:\\Users\\ShriRam Saini\\AppData\\Local\\Python\\bin\\python.exe\" -m unittest discover -s tests -v",
+            "problemMatcher": [],
+            "group": "test"
+        },
+        {
+            "label": "Run Complete Data Pipeline",
+            "type": "shell",
+            "command": "& \"C:\\Users\\ShriRam Saini\\AppData\\Local\\Python\\bin\\python.exe\" data_cleaning.py; & \"C:\\Users\\ShriRam Saini\\AppData\\Local\\Python\\bin\\python.exe\" python/sales_analysis.py; & \"C:\\Users\\ShriRam Saini\\AppData\\Local\\Python\\bin\\python.exe\" python/validation.py",
+            "problemMatcher": []
+        }
+    ]
+}

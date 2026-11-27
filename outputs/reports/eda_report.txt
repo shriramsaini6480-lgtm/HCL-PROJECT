@@ -1,0 +1,105 @@
+============================================================
+RETAIL SALES EXPLORATORY DATA ANALYSIS REPORT
+Dataset: cleaned_sales_data.csv
+Rows: 51,290   Columns: 33
+============================================================
+
+DATE RANGE
+  Earliest order: 2011-01-01
+  Latest  order:  2014-12-31
+  Months covered: 48
+
+COLUMN OVERVIEW
+  Column                         DType            Missing   Unique
+  -----------------------------------------------------------------
+  row id                         int64                  0   51,290
+  transaction id                 str                    0   25,035
+  date                           datetime64[us]         0    1,430
+  ship date                      str                    0    1,464
+  ship mode                      str                    0        4
+  customer id                    str                    0    1,590
+  customer name                  str                    0      795
+  segment                        str                    0        3
+  city                           str                    0    3,635
+  state                          str                    0    1,094
+  country                        str                    0      147
+  postal code                    float64           41,296      631
+  market                         str                    0        7
+  region                         str                    0       13
+  product id                     str                    0   10,292
+  product category               str                    0        3
+  sub-category                   str                    0       17
+  product name                   str                    0    3,788
+  total amount                   float64                0   22,995
+  quantity                       int64                  0       14
+  discount                       float64                0       27
+  profit                         float64                0   24,575
+  shipping cost                  float64                0   10,037
+  order priority                 str                    0        4
+  price per unit                 float64                0   12,297
+  profit margin pct              float64                0    5,945
+  year                           int64                  0        4
+  quarter                        int64                  0        4
+  month                          int64                  0       12
+  month name                     str                    0       12
+  year month                     str                    0       48
+  day name                       str                    0        7
+  shipping days                  int64                  0        8
+
+NUMERIC SUMMARY (key columns)
+  total amount         min=0.44  max=22638.48  mean=246.49  median=85.05  std=487.57
+  quantity             min=1.00  max=14.00  mean=3.48  median=3.00  std=2.28
+  profit               min=-6599.98  max=8399.98  mean=28.61  median=9.24  std=174.34
+  discount             min=0.00  max=0.85  mean=0.14  median=0.00  std=0.21
+  shipping cost        min=0.00  max=933.57  mean=26.38  median=7.79  std=57.30
+
+OUTLIER ANALYSIS (IQR method)
+  total amount         outliers=5,655 (11.0%)  fence=[-299.68, 581.50]
+  quantity             outliers=877 (1.7%)  fence=[-2.50, 9.50]
+  profit               outliers=9,755 (19.0%)  fence=[-55.22, 92.03]
+  discount             outliers=4,172 (8.1%)  fence=[-0.30, 0.50]
+  shipping cost        outliers=5,909 (11.5%)  fence=[-30.15, 57.21]
+
+CATEGORICAL DISTRIBUTIONS
+
+  PRODUCT CATEGORY:
+    Office Supplies                      31,273  (61.0%)
+    Technology                           10,141  (19.8%)
+    Furniture                             9,876  (19.3%)
+
+  SEGMENT:
+    Consumer                             26,518  (51.7%)
+    Corporate                            15,429  (30.1%)
+    Home Office                           9,343  (18.2%)
+
+  MARKET:
+    APAC                                 11,002  (21.5%)
+    LATAM                                10,294  (20.1%)
+    EU                                   10,000  (19.5%)
+    US                                    9,994  (19.5%)
+    EMEA                                  5,029  (9.8%)
+    Africa                                4,587  (8.9%)
+    Canada                                  384  (0.7%)
+
+  REGION:
+    Central                              11,117  (21.7%)
+    South                                 6,645  (13.0%)
+    EMEA                                  5,029  (9.8%)
+    North                                 4,785  (9.3%)
+    Africa                                4,587  (8.9%)
+    Oceania                               3,487  (6.8%)
+    West                                  3,203  (6.2%)
+    Southeast Asia                        3,129  (6.1%)
+    East                                  2,848  (5.6%)
+    North Asia                            2,338  (4.6%)
+    Central Asia                          2,048  (4.0%)
+    Caribbean                             1,690  (3.3%)
+    Canada                                  384  (0.7%)
+
+  SHIP MODE:
+    Standard Class                       30,775  (60.0%)
+    Second Class                         10,309  (20.1%)
+    First Class                           7,505  (14.6%)
+    Same Day                              2,701  (5.3%)
+
+END OF EDA REPORT

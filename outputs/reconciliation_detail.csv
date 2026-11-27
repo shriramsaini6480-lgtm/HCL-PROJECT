@@ -1,0 +1,10 @@
+check,expected,actual,diff,diff_pct,status,source_value,comparison_value
+Row count – Raw CSV,51290.0,51290.0,0.0,0.0,PASS,,
+Row count – Cleaned CSV vs Raw,51290.0,51290.0,0.0,0.0,PASS,,
+Row count – Fact CSV vs Raw,51290.0,51290.0,0.0,0.0,PASS,,
+Total Sales – Cleaned CSV vs Raw CSV,,,,0.0,PASS,12642501.91,12642501.91
+Total Sales – Fact CSV vs Raw CSV,,,,0.0,PASS,12642501.91,12642501.91
+Total Sales – SQLite Star Schema vs Raw CSV,,,,0.0,PASS,12642501.91,12642501.91
+Top Region Sales (Central) – Python vs SQL,2822302.52,2822302.52,,0.0,PASS,,
+Monthly Sales 2011-01 – Python vs SQL,98898.49,98898.49,,0.0,PASS,,
+Monthly Sales 2014-12 – Python vs SQL,503143.69,503143.69,,0.0,PASS,,

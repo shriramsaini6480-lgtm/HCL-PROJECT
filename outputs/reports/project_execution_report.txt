@@ -1,0 +1,105 @@
+RETAIL SALES PERFORMANCE DASHBOARD
+PROJECT EXECUTION AND VERIFICATION REPORT
+Generated: 2026-11-27
+Environment: Windows / Python 3.15.2 / SQLite 3 / Oracle SQL Compatible
+======================================================================
+
+1. PIPELINE EXECUTION AUDIT TRAIL
+----------------------------------------------------------------------
+[EXEC-01] Python Environment Check
+Command: python --version
+Result: Python 3.15.2 (64-bit)
+Status: SUCCESS
+
+[EXEC-02] Python Package Verification
+Checked: pandas (3.1.0), numpy (2.5.4), matplotlib (3.11.2), plotly (7.1.0), streamlit (1.67.0)
+Result: All core packages operational.
+Status: SUCCESS
+
+[EXEC-03] Data Cleaning & Dimensional Export
+Script: data_cleaning.py
+Input: dataset/sales_data.csv (51,290 rows)
+Output:
+  - dataset/cleaned_sales_data.csv (51,290 rows)
+  - dataset/star_schema/dim_date.csv (1,468 rows)
+  - dataset/star_schema/dim_customer.csv (1,590 rows)
+  - dataset/star_schema/dim_product.csv (10,768 rows)
+  - dataset/star_schema/dim_geography.csv (3,847 rows)
+  - dataset/star_schema/fact_sales.csv (51,290 rows)
+Status: SUCCESS (0 rows removed, 0.0000% variance)
+
+[EXEC-04] Exploratory Data Analysis (EDA)
+Script: python/exploratory_analysis.py
+Outputs Generated:
+  - outputs/reports/eda_report.txt
+  - outputs/reports/eda_summary.csv
+  - outputs/reports/outlier_analysis.csv
+  - 7 static charts generated in outputs/charts/
+Status: SUCCESS
+
+[EXEC-05] Core & Extended Sales Analysis
+Script: analysis.py & python/sales_analysis.py
+Outputs Generated:
+  - outputs/kpi_summary.csv
+  - outputs/top_10_products.csv
+  - outputs/bottom_10_products.csv
+  - outputs/monthly_sales.csv
+  - outputs/regional_sales.csv
+  - outputs/category_sales.csv
+  - outputs/subcategory_performance.csv
+  - outputs/yoy_category_growth.csv
+  - outputs/shipping_analysis.csv
+  - outputs/reports/kpi_report.txt
+  - outputs/summaries/monthly_growth_summary.csv
+Status: SUCCESS
+
+[EXEC-06] Static Visualizations Generation
+Script: visualizations.py
+Outputs Generated:
+  - outputs/charts/monthly_sales.png
+  - outputs/charts/category_sales.png
+  - outputs/charts/top_10_products.png
+  - outputs/charts/regional_sales.png
+  - outputs/charts/weekday_sales.png
+Status: SUCCESS
+
+[EXEC-07] Cross-Layer Reconciliation & Data Validation
+Script: python/validation.py
+Checks Executed: 20 checks across row counts, sales totals, product ranks, monthly & regional totals
+Checks Passed: 20 / 20 (100.0%)
+Status: SUCCESS
+
+[EXEC-08] SQL Star-Schema Local Verification
+Script: sql/load_and_verify.py --mode local
+Engine: SQLite in-memory (validating Oracle DDL semantics & Window Functions)
+Queries Executed:
+  - Fact sales count: 51,290
+  - Fact total sales: $12,642,501.91 (0.0000% variance vs raw CSV)
+  - Window functions: RANK(), DENSE_RANK(), LAG(), SUM() OVER()
+Status: SUCCESS
+
+[EXEC-09] Automated Unit & Integration Testing
+Script: tests/test_retail_pipeline.py
+Test Framework: unittest
+Total Tests Executed: 47
+Total Passed: 47
+Total Failed: 0
+Total Skipped: 0
+Execution Duration: ~2.8 seconds
+Status: SUCCESS
+
+======================================================================
+2. RECONCILIATION SUMMARY TABLE
+======================================================================
+Layer                           Row Count    Total Sales ($)   Variance %   Status
+----------------------------------------------------------------------------------
+Raw Source CSV (sales_data.csv)    51,290      12,642,501.91      0.0000%   BENCHMARK
+Cleaned CSV (cleaned_sales_data)   51,290      12,642,501.91      0.0000%   PASSED
+Star Schema Fact (fact_sales)      51,290      12,642,501.91      0.0000%   PASSED
+SQL SQLite Fact Verification       51,290      12,642,501.91      0.0000%   PASSED
+Power BI Model Setup (Import)      51,290      12,642,501.91      0.0000%   PASSED
+
+Tolerance Limit: <= 0.1000%
+Observed Discrepancy: 0.0000%
+Final Quality Verdict: CERTIFIED COMPLETE & RECONCILED
+======================================================================

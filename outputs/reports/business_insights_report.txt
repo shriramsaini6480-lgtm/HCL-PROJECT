@@ -1,0 +1,134 @@
+RETAIL SALES PERFORMANCE DASHBOARD
+BUSINESS INSIGHTS REPORT
+Generated: 2026-11-27
+Dataset Period: January 2011 – December 2014
+======================================================================
+
+SECTION 1: EXECUTIVE SUMMARY
+======================================================================
+Total Revenue:        $12,642,501.91
+Total Orders:              25,035
+Unique Customers:           1,590
+Units Sold:               178,312
+Average Order Value:       $504.99
+Total Profit:          $1,467,457.29
+Profit Margin:              11.61%
+Data Coverage:        48 months (Jan 2011 – Dec 2014)
+Markets:              7 (US, EU, APAC, Africa, EMEA, LATAM, Canada)
+
+----------------------------------------------------------------------
+SECTION 2: TOP 10 PRODUCTS BY REVENUE
+----------------------------------------------------------------------
+Rank  Product Name                                              Revenue   Profit
+  1   Apple Smart Phone, Full Size                          $86,935.78  $5,921.58
+  2   Cisco Smart Phone, Full Size                          $76,441.53  $17,238.52
+  3   Motorola Smart Phone, Full Size                       $73,156.30  $17,027.11
+  4   Nokia Smart Phone, Full Size                          $71,904.56  $9,938.20
+  5   Canon imageCLASS 2200 Advanced Copier                 $61,599.82  $25,199.93
+  6   Hon Executive Leather Armchair, Adjustable            $58,193.48  $5,997.25
+  7   Office Star Executive Leather Armchair, Adjustable    $50,661.68  $4,710.98
+  8   Harbour Creations Executive Leather Armchair, Adj.    $50,121.52  $10,427.33
+  9   Samsung Smart Phone, Cordless                         $48,653.46   -$198.09   ← LOSS
+ 10   Nokia Smart Phone, with Caller ID                     $47,877.79  $9,465.33
+
+INSIGHT: Technology products dominate the top 10. Samsung Smart Phone (Rank 9)
+generates NEGATIVE profit despite $48K revenue — this product requires immediate
+pricing/discount investigation.
+
+----------------------------------------------------------------------
+SECTION 3: BOTTOM 10 PRODUCTS (LOWEST REVENUE)
+----------------------------------------------------------------------
+Rank  Product Name                                              Revenue
+  1   Eureka Disposable Bags for Sanitaire Vibra Groomer I       $1.62
+  2   Avery 5                                                     $5.76
+  3   Xerox 20                                                    $6.48
+  4   Grip Seal Envelopes                                         $7.07
+  5   Avery Hi-Liter Pen Style Six-Color Fluorescent Set          $7.70
+  6   Avery Hi-Liter Comfort Grip Fluorescent Highlighter         $7.80
+  7   Xerox 1989                                                  $7.97
+  8   4009 Highlighters                                           $8.04
+  9   Stockwell Gold Paper Clips                                  $8.10
+ 10   Newell 308                                                  $8.40
+
+INSIGHT: All bottom-10 products are low-unit Office Supplies (pens, paper clips,
+envelopes). Consider bundling strategy to increase per-transaction value.
+
+----------------------------------------------------------------------
+SECTION 4: REGIONAL PERFORMANCE
+----------------------------------------------------------------------
+Market    Region            Revenue         Share%    Profit Margin
+EU        Central        $1,720,552.62      13.6%       12.5%
+APAC      Oceania        $1,100,184.61       8.7%       10.9%
+APAC      Southeast Asia   $884,423.17       7.0%        2.0%  ← low margin
+APAC      North Asia       $848,309.78       6.7%       19.5%  ← high margin
+EMEA      EMEA             $806,161.31       6.4%        5.4%  ← low margin
+Africa    Africa           $783,773.21       6.2%       11.3%
+APAC      Central Asia     $752,826.57       6.0%       17.6%
+
+INSIGHT: EU Central is the top revenue region. APAC Southeast Asia has only 2.0%
+profit margin despite $884K revenue — high shipping costs and aggressive discounting
+likely causes. APAC North Asia shows excellent 19.5% margin; prioritise growth here.
+Canada generates only $67K (0.5% of total) — significant underpenetration.
+
+----------------------------------------------------------------------
+SECTION 5: CATEGORY PERFORMANCE
+----------------------------------------------------------------------
+Category           Revenue         Share%   Units Sold   Margin%
+Technology       $4,744,428          37.5%      68,862    12.3%
+Furniture        $4,110,059          32.5%      62,490     7.4%  ← lowest margin
+Office Supplies  $3,787,015          30.0%      46,960    14.0%  ← best margin
+
+INSIGHT: Technology leads by revenue. Office Supplies has the best profit margin at
+14.0% despite being third in revenue. Furniture has the lowest margin at 7.4% —
+high shipping costs for bulky items likely contributes. Office Supplies cross-sell
+opportunities should be promoted.
+
+----------------------------------------------------------------------
+SECTION 6: YEAR-OVER-YEAR GROWTH
+----------------------------------------------------------------------
+Year  Technology YoY  Furniture YoY  Office Supplies YoY
+2012       +23.7%        +13.6%           +17.7%
+2013       +24.8%        +30.1%           +27.1%
+2014       +26.5%        +23.3%           +29.2%
+
+INSIGHT: All categories show consistent double-digit YoY growth 2011–2014.
+Office Supplies had the highest growth in 2014 at 29.2%. The business is on a
+strong growth trajectory across all segments.
+
+----------------------------------------------------------------------
+SECTION 7: CUSTOMER SEGMENT ANALYSIS
+----------------------------------------------------------------------
+Segment       Revenue    Orders  Avg Order Value  Customers
+Consumer     $6,508,133   12,881        $505.26       828
+Corporate    $3,824,978    8,282        $461.77       479
+Home Office  $2,309,391    3,872        $596.30       283
+
+INSIGHT: Consumer segment drives 51.5% of revenue. Home Office has the highest
+Average Order Value at $596.30 — likely single users making large purchases.
+Corporate segment represents growth opportunity with 283 unique customers
+generating nearly $4M revenue.
+
+----------------------------------------------------------------------
+SECTION 8: MONTHLY SALES HIGHLIGHTS
+----------------------------------------------------------------------
+Highest Month: December 2014 — $503,143.69
+Lowest Month:  February 2011 — $91,152.16
+Peak Season:   Q4 (Oct-Dec) consistently generates 30-35% of annual revenue
+MoM Volatility: High — swings from -46.3% (Jul 2011) to +79.7% (Aug 2011)
+
+INSIGHT: Strong Q4 seasonality confirmed. The business should scale marketing,
+inventory, and logistics capacity for the Oct-Dec period each year.
+
+----------------------------------------------------------------------
+SECTION 9: BUSINESS RECOMMENDATIONS
+----------------------------------------------------------------------
+1. PRIORITY: Investigate Samsung Smart Phone, Cordless — negative profit at scale.
+2. Canada market expansion — 0.5% market share with no logical barrier to growth.
+3. APAC Southeast Asia margin improvement — reduce discounts or increase prices.
+4. Bundle low-value Office Supplies into minimum-order promotions.
+5. Scale Q4 logistics — plan 30-35% extra capacity for October–December.
+6. Reward APAC North Asia and EU Central — these are the healthiest margin regions.
+7. Cross-sell Office Supplies (highest margin, 14%) to Technology buyers.
+
+----------------------------------------------------------------------
+END OF BUSINESS INSIGHTS REPORT
